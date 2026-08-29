@@ -1,0 +1,6 @@
+{
+  "name": "TruthLens - AI-Powered Fake News Detection",
+  "description": "Simple, minimal, and professional AI-powered fake news detection system analyzing news veracity with TF-IDF and NLP classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
