@@ -72,10 +72,6 @@ Analysis Report
 
 ---
 
-# 🤖 AI Intervention
-
-AI plays an important role in the application beyond simple classification.
-
 ### 1. NLP-Based Text Analysis
 
 The system uses Natural Language Processing techniques to process the submitted article.
@@ -121,24 +117,6 @@ the system can provide:
 > The article contains linguistic patterns and phrases that are commonly associated with previously identified misleading content.
 
 The AI-generated explanation helps users understand the result rather than simply receiving a classification.
-
----
-
-### 4. Google AI Studio / Gemini Integration
-
-The application can use **Google AI Studio and the Gemini API** for AI-assisted analysis.
-
-Google AI Studio can be used during development to:
-
-* Prototype AI prompts
-* Test Gemini responses
-* Develop AI-assisted explanations
-* Experiment with different prompts
-* Integrate Gemini API functionality into the application
-
-The Gemini API can be used to generate an additional natural-language explanation based on the classification result and article content.
-
-> **Important:** Generative AI should be treated as an explanatory layer, not as the sole source of truth. The primary Real/Fake classification should come from the trained NLP/ML model.
 
 ---
 
@@ -425,38 +403,6 @@ npm run dev
 ```
 
 The application will start on the local development server.
-
----
-
-# 🌐 Google AI Studio
-
-The application can be developed and prototyped using **Google AI Studio**.
-
-AI Studio provides an environment for experimenting with Gemini models and developing AI-powered functionality.
-
-### AI Studio App
-
-**TruthLens AI**
-
-Google AI Studio project:
-
-https://ai.studio/apps/279fa3b1-14f4-47ea-b1f2-28e1d896ad98
-
----
-
-# 🔐 API Key Security
-
-The Gemini API key must be stored securely using environment variables.
-
-Example:
-
-```env
-GEMINI_API_KEY=your_api_key
-```
-
-Do not write the API key directly inside source code.
-
-Do not upload `.env.local` to GitHub.
 
 ---
 
